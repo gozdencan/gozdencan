@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Merhaba, Ben Gözde Nur Can👋
+Endüstri mühendisliği öğrencisiyim.
 <!--
 **gozdencan/gozdencan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
